@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "resource": "zero_pausemenu",
+  "version": "0.3.29",
+  "download": "https://portal.cfx.re/assets/granted-assets",
+  "notes": [
+    "ES: Añade una comprobación configurable al iniciar el recurso. La consola avisa si el archivo oficial de versiones de GitHub anuncia una versión más reciente.",
+    "EN: Adds a configurable startup version check. The server console reports when the official GitHub version file lists a newer release."
+  ]
+}
