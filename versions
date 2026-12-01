@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "resource": "zero_pausemenu",
-  "version": "0.3.29",
+  "version": "0.3.32",
   "download": "https://portal.cfx.re/assets/granted-assets",
   "notes": [
-    "ES: Añade una comprobación configurable al iniciar el recurso. La consola avisa si el archivo oficial de versiones de GitHub anuncia una versión más reciente.",
-    "EN: Adds a configurable startup version check. The server console reports when the official GitHub version file lists a newer release."
+    "ES: Declara como editables la configuración Lua, el puente de frameworks y toda la interfaz NUI. El resto del código Lua queda sujeto a Asset Escrow.",
+    "EN: Marks the Lua configuration, framework bridge, and full NUI as editable. The remaining Lua code is covered by Asset Escrow."
   ]
 }
